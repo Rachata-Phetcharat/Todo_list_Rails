@@ -1,0 +1,30 @@
+<div class="min-h-screen bg-gradient-to-br from-slate-50 via-violet-50 to-slate-100 py-12 px-4">
+  <div class="max-w-xl mx-auto">
+
+    <%# Back link %>
+    <%= link_to todos_path,
+        class: "inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-violet-600
+                font-medium mb-6 transition duration-150" do %>
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+      </svg>
+      กลับไปรายการ
+    <% end %>
+
+    <%# Card %>
+    <div class="bg-white border border-slate-100 rounded-3xl shadow-sm shadow-slate-100 p-8">
+      <div class="mb-7">
+        <div class="w-11 h-11 bg-violet-100 rounded-2xl flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-violet-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+          </svg>
+        </div>
+        <h1 class="text-2xl font-bold text-slate-800">เพิ่มงานใหม่</h1>
+        <p class="text-slate-500 text-sm mt-1">กรอกรายละเอียดงานที่ต้องทำ</p>
+      </div>
+
+      <%= render "form" %>
+    </div>
+
+  </div>
+</div>
